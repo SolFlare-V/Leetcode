@@ -18,6 +18,7 @@
 | [0390-elimination-game](https://github.com/SolFlare-V/Leetcode/tree/master/0390-elimination-game) |
 | [0441-arranging-coins](https://github.com/SolFlare-V/Leetcode/tree/master/0441-arranging-coins) |
 | [0492-construct-the-rectangle](https://github.com/SolFlare-V/Leetcode/tree/master/0492-construct-the-rectangle) |
+| [0507-perfect-number](https://github.com/SolFlare-V/Leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/SolFlare-V/Leetcode/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/SolFlare-V/Leetcode/tree/master/0877-stone-game) |
 | [0991-broken-calculator](https://github.com/SolFlare-V/Leetcode/tree/master/0991-broken-calculator) |
