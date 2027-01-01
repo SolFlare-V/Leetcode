@@ -198,6 +198,7 @@
 | [0482-license-key-formatting](https://github.com/SolFlare-V/Leetcode/tree/master/0482-license-key-formatting) |
 | [0500-keyboard-row](https://github.com/SolFlare-V/Leetcode/tree/master/0500-keyboard-row) |
 | [0520-detect-capital](https://github.com/SolFlare-V/Leetcode/tree/master/0520-detect-capital) |
+| [0521-longest-uncommon-subsequence-i](https://github.com/SolFlare-V/Leetcode/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0686-repeated-string-match](https://github.com/SolFlare-V/Leetcode/tree/master/0686-repeated-string-match) |
 | [0748-shortest-completing-word](https://github.com/SolFlare-V/Leetcode/tree/master/0748-shortest-completing-word) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/SolFlare-V/Leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
